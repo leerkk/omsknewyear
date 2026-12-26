@@ -877,6 +877,37 @@
       align-self: center;
     }
   }
+
+  .hero-promo-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 20px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: rgba(240, 215, 133, 0.14);
+      border: 1px solid rgba(240, 215, 133, 0.42);
+      color: var(--gold-light);
+      font-size: 12px;
+      line-height: 1.4;
+    }
+    .game-promo-note {
+      display: inline-block;
+      margin-top: 14px;
+      padding: 9px 15px;
+      border-radius: 10px;
+      background: rgba(139, 30, 36, 0.08);
+      border: 1px solid rgba(139, 30, 36, 0.25);
+      color: var(--wine);
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    @media (max-width: 420px) {
+      .header-site-link span {
+        display: none;
+      }
+    }
   </style>
 </head>
 <body>
@@ -951,6 +982,9 @@
           <div>
             <h2 class="section-title" id="game-title">Наведи порядок <em>на полке</em></h2>
             <p class="section-description">Книги перепутались перед праздниками. Выберите книгу, а затем свободное место на подходящей полке — или перетащите её мышью.</p>
+            <p class="game-promo-note">
+              Соберите все <strong>8 книг</strong> по полкам, чтобы открыть форму и забрать <strong>праздничный промокод</strong>.
+            </p>
           </div>
           <div class="game-score" aria-live="polite" aria-atomic="true">
             <small>Уже на месте</small><strong><span id="score">0</span> / 8</strong>
